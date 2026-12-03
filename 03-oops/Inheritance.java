@@ -1,4 +1,3 @@
-
 class Car {
     protected String brand;
     protected String model;

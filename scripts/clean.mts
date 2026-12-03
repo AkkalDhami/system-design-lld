@@ -1,6 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 
+const FILES = [".class", ".exe"];
+
 function removeClassFiles(directory: string): void {
   for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
     const fullPath = path.join(directory, entry.name);
