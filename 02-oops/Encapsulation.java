@@ -1,5 +1,3 @@
-
-
 /*
 ? Encapsulation:
 * Encapsulation is a process of wrapping data and methods into a single unit called class.

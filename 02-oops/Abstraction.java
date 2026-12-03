@@ -1,5 +1,3 @@
-
-
 interface Car {
   void startEngine();
 
