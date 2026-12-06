@@ -2,6 +2,8 @@
 
 using namespace std;
 
+//* The Strategy Pattern is a behavioral design pattern that allows you to define a family of algorithms, encapsulate each algorithm separately, and make them interchangeable at runtime.
+
 // --- Strategy Interface for Walk ---
 class WalkableRobot {
 public:
